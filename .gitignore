@@ -1,2 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Modèles sauvegardés + cache API
+backend/models/saved/
+backend/.cache/
+
+# Variables d'environnement — NE JAMAIS COMMITTER
 .env
+.env.local
+.env.*.local
+
+# Node / React
 node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
