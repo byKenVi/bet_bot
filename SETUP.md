@@ -30,9 +30,7 @@
 1. Ouvrir Telegram → chercher `@BotFather`
 2. Envoyer `/newbot` → donner un nom (ex: BetBot Kevin) → un username (ex: betbotkevin_bot)
 3. Copier le **token** (format `7123456789:AAF-abcde...`)
-8545199174:AAESZrf29_Z2yUolnAF8Pe2AR9NMh7qyh6M
 4. Chercher `@userinfobot` → envoyer `/start` → copier ton **id** (nombre entier, ex: `987654321`)
-5955515899
 
 ---
 
